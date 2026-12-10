@@ -22,7 +22,7 @@ project:
   #       - conceptualization
   #       - writing - original draft
     - name:
-          given: Miruna
+        given: Miruna
   #       family: Lovelace
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
@@ -33,18 +33,7 @@ project:
   #       - conceptualization
   #       - writing - original draft
     - name:
-            given: Sonja
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  - name:
-          given: Luka
+        given: Sonja
   #       family: Lovelace
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
@@ -55,8 +44,19 @@ project:
   #       - conceptualization
   #       - writing - original draft
     - name:
-            given: Jatin
-            family: Khilnani
+        given: Luka
+  #       family: Lovelace
+  #     orcid: 0000-0000-0000-0000
+  #     affiliations:
+  #       - Your Institution
+  #     email: you@example.org
+  #     corresponding: true
+  #     roles:
+  #       - conceptualization
+  #       - writing - original draft
+    - name:
+        given: Jatin
+        family: Khilnani
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
   #       - Your Institution
