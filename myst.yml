@@ -12,7 +12,7 @@ project:
   authors:
     - name:
         given: Keshav
-  #       family: Lovelace
+        family: Singh
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
   #       - Your Institution
@@ -23,7 +23,7 @@ project:
   #       - writing - original draft
     - name:
         given: Miruna
-  #       family: Lovelace
+        family: <>
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
   #       - Your Institution
@@ -34,7 +34,7 @@ project:
   #       - writing - original draft
     - name:
         given: Sonja
-  #       family: Lovelace
+        family: Djuric
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
   #       - Your Institution
@@ -45,7 +45,7 @@ project:
   #       - writing - original draft
     - name:
         given: Luka
-  #       family: Lovelace
+        family: Valjin
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
   #       - Your Institution
@@ -65,8 +65,8 @@ project:
   #     roles:
   #       - conceptualization
   #       - writing - original draft
-  # keywords:
-  #   - keyword one
+  keywords:
+    - keyword one
   #   - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
