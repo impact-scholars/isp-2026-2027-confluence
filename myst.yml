@@ -9,10 +9,10 @@ project:
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-confluence
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
+  authors:
+    - name:
+        given: Keshav
+        family: Singh
   #     orcid: 0000-0000-0000-0000
   #     affiliations:
   #       - Your Institution
@@ -21,8 +21,52 @@ project:
   #     roles:
   #       - conceptualization
   #       - writing - original draft
-  # keywords:
-  #   - keyword one
+    - name:
+        given: Miruna
+        family: <>
+  #     orcid: 0000-0000-0000-0000
+  #     affiliations:
+  #       - Your Institution
+  #     email: you@example.org
+  #     corresponding: true
+  #     roles:
+  #       - conceptualization
+  #       - writing - original draft
+    - name:
+        given: Sonja
+        family: Djuric
+  #     orcid: 0000-0000-0000-0000
+  #     affiliations:
+  #       - Your Institution
+  #     email: you@example.org
+  #     corresponding: true
+  #     roles:
+  #       - conceptualization
+  #       - writing - original draft
+    - name:
+        given: Luka
+        family: Valjin
+  #     orcid: 0000-0000-0000-0000
+  #     affiliations:
+  #       - Your Institution
+  #     email: you@example.org
+  #     corresponding: true
+  #     roles:
+  #       - conceptualization
+  #       - writing - original draft
+    - name:
+        given: Jatin
+        family: Khilnani
+  #     orcid: 0000-0000-0000-0000
+  #     affiliations:
+  #       - Your Institution
+  #     email: you@example.org
+  #     corresponding: true
+  #     roles:
+  #       - conceptualization
+  #       - writing - original draft
+  keywords:
+    - keyword one
   #   - keyword two
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
